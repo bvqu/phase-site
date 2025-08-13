@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Phase — Sign in</title>
+    <meta name="description" content="Phase is a modern platform. Sign in to continue." />
+    <meta name="keywords" content="Phase, login, authentication" />
+    <meta name="author" content="Phase" />
+
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+
+    <meta property="og:title" content="Phase — Sign in" />
+    <meta property="og:description" content="Sign in to your Phase account." />
+    <meta property="og:type" content="website" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Phase",
+        "url": "https://example.com",
+        "logo": "images/favicon.svg",
+        "description": "Phase is a modern platform.",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "email": "support@example.com",
+          "availableLanguage": ["English"]
+        }
+      }
+    </script>
+
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <a class="brand" href="#" aria-label="Phase home">
+          <span class="brand-mark" aria-hidden="true">◆</span>
+          <span class="brand-name">Phase</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="auth-shell">
+      <section class="auth-card" aria-labelledby="signin-title">
+        <h1 id="signin-title" class="auth-title">Sign in to Phase</h1>
+        <p class="auth-subtitle">Welcome back. Please enter your details.</p>
+
+        <form id="loginForm" novalidate>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@phase.app" required />
+            <p class="field-hint" id="email-hint">Use a valid email address</p>
+          </div>
+
+          <div class="field">
+            <label for="password">Password</label>
+            <div class="password-field">
+              <input id="password" name="password" type="password" autocomplete="current-password" minlength="8" placeholder="••••••••" required />
+              <button type="button" id="togglePassword" class="ghost-button" aria-label="Show password" aria-pressed="false">Show</button>
+            </div>
+            <p class="field-hint" id="password-hint">At least 8 characters</p>
+          </div>
+
+          <div class="row align-center space-between">
+            <label class="checkbox">
+              <input type="checkbox" id="remember" name="remember" />
+              <span>Remember me</span>
+            </label>
+            <a href="#" class="link">Forgot password?</a>
+          </div>
+
+          <button class="primary-button" type="submit">Sign in</button>
+
+          <div id="message" class="message" role="status" aria-live="polite"></div>
+        </form>
+
+        <p class="auth-footer">
+          New to Phase? <a href="#" class="link">Create an account</a>
+        </p>
+      </section>
+    </main>
+
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>
